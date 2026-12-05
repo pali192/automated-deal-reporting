@@ -1,0 +1,421 @@
+{
+  "company_name": "Alderbridge Materials",
+  "reporting_years": [
+    2025,
+    2024
+  ],
+  "currency": "EUR",
+  "scope": "consolidated",
+  "financial_values": [
+    {
+      "metric": "revenue",
+      "reporting_year": 2025,
+      "status": "AMBIGUOUS",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": null,
+      "currency": null,
+      "original_amount": null,
+      "unit_multiplier": null,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "Net sales",
+            "72,400",
+            "68,000"
+          ],
+          "header": [
+            "EUR thousands",
+            "2025",
+            "2024"
+          ],
+          "source_excerpt": "Net sales | 72,400 | 68,000",
+          "source_context": "EUR thousands | 2025 | 2024",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.",
+          "period": "calendar_year",
+          "column": 1,
+          "scope": "consolidated",
+          "currency": "EUR",
+          "original_units": "EUR thousands",
+          "unit_multiplier": 1000
+        },
+        {
+          "source_page": 3,
+          "row": [
+            "Revenue",
+            "71,900",
+            "68,000"
+          ],
+          "header": [
+            "EUR thousands",
+            "2025",
+            "2024"
+          ],
+          "source_excerpt": "Revenue | 71,900 | 68,000",
+          "source_context": "EUR thousands | 2025 | 2024",
+          "statement_heading": "Consolidated income statement - comparative schedules",
+          "table_context": "Consolidated income statement - comparative\nschedules\nYears ended 31 December.\nSchedule A reproduces the group revenue totals for both reporting years.",
+          "period": "calendar_year",
+          "column": 1,
+          "scope": "consolidated",
+          "currency": "EUR",
+          "original_units": "EUR thousands",
+          "unit_multiplier": 1000
+        }
+      ]
+    },
+    {
+      "metric": "revenue",
+      "reporting_year": 2024,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "68000000",
+      "currency": "EUR",
+      "original_amount": "68000",
+      "unit_multiplier": 1000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "Net sales",
+            "72,400",
+            "68,000"
+          ],
+          "header": [
+            "EUR thousands",
+            "2025",
+            "2024"
+          ],
+          "source_excerpt": "Net sales | 72,400 | 68,000",
+          "source_context": "EUR thousands | 2025 | 2024",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.",
+          "period": "calendar_year",
+          "column": 2,
+          "scope": "consolidated",
+          "currency": "EUR",
+          "original_units": "EUR thousands",
+          "unit_multiplier": 1000
+        },
+        {
+          "source_page": 3,
+          "row": [
+            "Revenue",
+            "71,900",
+            "68,000"
+          ],
+          "header": [
+            "EUR thousands",
+            "2025",
+            "2024"
+          ],
+          "source_excerpt": "Revenue | 71,900 | 68,000",
+          "source_context": "EUR thousands | 2025 | 2024",
+          "statement_heading": "Consolidated income statement - comparative schedules",
+          "table_context": "Consolidated income statement - comparative\nschedules\nYears ended 31 December.\nSchedule A reproduces the group revenue totals for both reporting years.",
+          "period": "calendar_year",
+          "column": 2,
+          "scope": "consolidated",
+          "currency": "EUR",
+          "original_units": "EUR thousands",
+          "unit_multiplier": 1000
+        }
+      ]
+    },
+    {
+      "metric": "ebitda",
+      "reporting_year": 2025,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "11400000",
+      "currency": "EUR",
+      "original_amount": "11400",
+      "unit_multiplier": 1000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "EBITDA",
+            "11,400",
+            "10,000"
+          ],
+          "header": [
+            "EUR thousands",
+            "2025",
+            "2024"
+          ],
+          "source_excerpt": "EBITDA | 11,400 | 10,000",
+          "source_context": "EUR thousands | 2025 | 2024",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.",
+          "period": "calendar_year",
+          "column": 1,
+          "scope": "consolidated",
+          "currency": "EUR",
+          "original_units": "EUR thousands",
+          "unit_multiplier": 1000
+        }
+      ]
+    },
+    {
+      "metric": "ebitda",
+      "reporting_year": 2024,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "10000000",
+      "currency": "EUR",
+      "original_amount": "10000",
+      "unit_multiplier": 1000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "EBITDA",
+            "11,400",
+            "10,000"
+          ],
+          "header": [
+            "EUR thousands",
+            "2025",
+            "2024"
+          ],
+          "source_excerpt": "EBITDA | 11,400 | 10,000",
+          "source_context": "EUR thousands | 2025 | 2024",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.",
+          "period": "calendar_year",
+          "column": 2,
+          "scope": "consolidated",
+          "currency": "EUR",
+          "original_units": "EUR thousands",
+          "unit_multiplier": 1000
+        }
+      ]
+    },
+    {
+      "metric": "ebit",
+      "reporting_year": 2025,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "8900000",
+      "currency": "EUR",
+      "original_amount": "8900",
+      "unit_multiplier": 1000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "Operating profit",
+            "8,900",
+            "8,100"
+          ],
+          "header": [
+            "EUR thousands",
+            "2025",
+            "2024"
+          ],
+          "source_excerpt": "Operating profit | 8,900 | 8,100",
+          "source_context": "EUR thousands | 2025 | 2024",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.",
+          "period": "calendar_year",
+          "column": 1,
+          "scope": "consolidated",
+          "currency": "EUR",
+          "original_units": "EUR thousands",
+          "unit_multiplier": 1000
+        }
+      ]
+    },
+    {
+      "metric": "ebit",
+      "reporting_year": 2024,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "8100000",
+      "currency": "EUR",
+      "original_amount": "8100",
+      "unit_multiplier": 1000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "Operating profit",
+            "8,900",
+            "8,100"
+          ],
+          "header": [
+            "EUR thousands",
+            "2025",
+            "2024"
+          ],
+          "source_excerpt": "Operating profit | 8,900 | 8,100",
+          "source_context": "EUR thousands | 2025 | 2024",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.",
+          "period": "calendar_year",
+          "column": 2,
+          "scope": "consolidated",
+          "currency": "EUR",
+          "original_units": "EUR thousands",
+          "unit_multiplier": 1000
+        }
+      ]
+    },
+    {
+      "metric": "net_income",
+      "reporting_year": 2025,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "6200000",
+      "currency": "EUR",
+      "original_amount": "6200",
+      "unit_multiplier": 1000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "Net profit",
+            "6,200",
+            "5,600"
+          ],
+          "header": [
+            "EUR thousands",
+            "2025",
+            "2024"
+          ],
+          "source_excerpt": "Net profit | 6,200 | 5,600",
+          "source_context": "EUR thousands | 2025 | 2024",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.",
+          "period": "calendar_year",
+          "column": 1,
+          "scope": "consolidated",
+          "currency": "EUR",
+          "original_units": "EUR thousands",
+          "unit_multiplier": 1000
+        }
+      ]
+    },
+    {
+      "metric": "net_income",
+      "reporting_year": 2024,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "5600000",
+      "currency": "EUR",
+      "original_amount": "5600",
+      "unit_multiplier": 1000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "Net profit",
+            "6,200",
+            "5,600"
+          ],
+          "header": [
+            "EUR thousands",
+            "2025",
+            "2024"
+          ],
+          "source_excerpt": "Net profit | 6,200 | 5,600",
+          "source_context": "EUR thousands | 2025 | 2024",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.",
+          "period": "calendar_year",
+          "column": 2,
+          "scope": "consolidated",
+          "currency": "EUR",
+          "original_units": "EUR thousands",
+          "unit_multiplier": 1000
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "code": "SCOPE_EXCLUDED",
+      "message": "Disclosures outside the selected consolidated scope were excluded.",
+      "metric": null,
+      "reporting_year": null,
+      "source_pages": [
+        4
+      ]
+    },
+    {
+      "code": "CONFLICT",
+      "message": "Disclosures disagree on normalized amounts or currencies.",
+      "metric": "revenue",
+      "reporting_year": 2025,
+      "source_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "DUPLICATE",
+      "message": "Multiple disclosures report the same normalized amount.",
+      "metric": "revenue",
+      "reporting_year": 2024,
+      "source_pages": [
+        2,
+        3
+      ]
+    }
+  ],
+  "calculations": [
+    {
+      "metric": "ebitda_margin",
+      "reporting_year": 2025,
+      "percentage": null,
+      "explanation": "revenue for 2025 is ambiguous."
+    },
+    {
+      "metric": "ebit_margin",
+      "reporting_year": 2025,
+      "percentage": null,
+      "explanation": "revenue for 2025 is ambiguous."
+    },
+    {
+      "metric": "net_profit_margin",
+      "reporting_year": 2025,
+      "percentage": null,
+      "explanation": "revenue for 2025 is ambiguous."
+    },
+    {
+      "metric": "ebitda_margin",
+      "reporting_year": 2024,
+      "percentage": "14.7058823529411764705882352941176470588235294117647058823529",
+      "explanation": null
+    },
+    {
+      "metric": "ebit_margin",
+      "reporting_year": 2024,
+      "percentage": "11.9117647058823529411764705882352941176470588235294117647059",
+      "explanation": null
+    },
+    {
+      "metric": "net_profit_margin",
+      "reporting_year": 2024,
+      "percentage": "8.23529411764705882352941176470588235294117647058823529411765",
+      "explanation": null
+    },
+    {
+      "metric": "revenue_growth",
+      "reporting_year": 2025,
+      "percentage": null,
+      "explanation": "revenue for 2025 is ambiguous."
+    }
+  ],
+  "demonstration": true
+}

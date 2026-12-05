@@ -1,0 +1,47 @@
+{
+  "standard-report": {
+    "company": "Nordwerk Industrial Systems",
+    "currency": "EUR",
+    "warnings": [],
+    "revenue": [42500000, 48200000],
+    "ebitda": [6800000, 8100000],
+    "ebit": [4900000, 6200000],
+    "net_income": [3200000, 4100000],
+    "ebitda_margin": [0.16, 0.168],
+    "ebit_margin": [0.1153, 0.1286],
+    "net_profit_margin": [0.0753, 0.0851],
+    "revenue_growth": ["Unavailable", 0.1341],
+    "chart": {"0": 42.5, "1": 48.2},
+    "status_counts": [8, 0, 0]
+  },
+  "missing-data-report": {
+    "company": "Harbor Vale Logistics",
+    "currency": "USD",
+    "warnings": ["MISSING", "MISSING"],
+    "revenue": [48200000, 51400000],
+    "ebitda": ["Missing", "Missing"],
+    "ebit": [4600000, 2100000],
+    "net_income": [2500000, -1500000],
+    "ebitda_margin": ["Unavailable", "Unavailable"],
+    "ebit_margin": [0.0954, 0.0409],
+    "net_profit_margin": [0.0519, -0.0292],
+    "revenue_growth": ["Unavailable", 0.0664],
+    "chart": {"0": 48.2, "1": 51.4},
+    "status_counts": [6, 2, 0]
+  },
+  "ambiguous-report": {
+    "company": "Alderbridge Materials",
+    "currency": "EUR",
+    "warnings": ["SCOPE_EXCLUDED", "CONFLICT", "DUPLICATE"],
+    "revenue": [68000000, "Ambiguous"],
+    "ebitda": [10000000, 11400000],
+    "ebit": [8100000, 8900000],
+    "net_income": [5600000, 6200000],
+    "ebitda_margin": [0.1471, "Unavailable"],
+    "ebit_margin": [0.1191, "Unavailable"],
+    "net_profit_margin": [0.0824, "Unavailable"],
+    "revenue_growth": ["Unavailable", "Unavailable"],
+    "chart": {"0": 68},
+    "status_counts": [7, 0, 1]
+  }
+}

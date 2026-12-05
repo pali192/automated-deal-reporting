@@ -1,0 +1,63 @@
+# Internal development documentation
+*.md
+!/README.md
+/.agents/
+/.claude/
+/.codex/
+/.cursor/
+/.aider*
+/.windsurf/
+
+# Python environments and caches
+.venv/
+venv/
+env/
+.virtualenv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.nox/
+
+# Coverage and packaging
+.coverage
+.coverage.*
+coverage.json
+coverage.xml
+coverage.lcov
+htmlcov/
+build/
+dist/
+*.egg-info/
+*.dist-info/
+*.egg
+*.whl
+
+# Local configuration and secrets
+.env
+.env.*
+.envrc
+.aws/
+.ssh/
+/secrets/
+.netrc
+.pypirc
+*.pem
+*.key
+*.p12
+*.pfx
+.idea/
+.vscode/
+*.code-workspace
+
+# Local output, system files, and temporary files
+output/
+/tmp/
+.DS_Store
+._*
+*.log
+*.tmp
+*.swp
+*~

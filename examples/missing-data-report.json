@@ -1,0 +1,364 @@
+{
+  "company_name": "Harbor Vale Logistics",
+  "reporting_years": [
+    2025,
+    2024
+  ],
+  "currency": "USD",
+  "scope": "consolidated",
+  "financial_values": [
+    {
+      "metric": "revenue",
+      "reporting_year": 2025,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "51400000.0",
+      "currency": "USD",
+      "original_amount": "51.4",
+      "unit_multiplier": 1000000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "Turnover",
+            "48.2",
+            "51.4"
+          ],
+          "header": [
+            "USD millions",
+            "2024",
+            "2025"
+          ],
+          "source_excerpt": "Turnover | 48.2 | 51.4",
+          "source_context": "USD millions | 2024 | 2025",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.\nComparative figures precede the current year. EBITDA is undisclosed.",
+          "period": "calendar_year",
+          "column": 2,
+          "scope": "consolidated",
+          "currency": "USD",
+          "original_units": "USD millions",
+          "unit_multiplier": 1000000
+        }
+      ]
+    },
+    {
+      "metric": "revenue",
+      "reporting_year": 2024,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "48200000.0",
+      "currency": "USD",
+      "original_amount": "48.2",
+      "unit_multiplier": 1000000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "Turnover",
+            "48.2",
+            "51.4"
+          ],
+          "header": [
+            "USD millions",
+            "2024",
+            "2025"
+          ],
+          "source_excerpt": "Turnover | 48.2 | 51.4",
+          "source_context": "USD millions | 2024 | 2025",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.\nComparative figures precede the current year. EBITDA is undisclosed.",
+          "period": "calendar_year",
+          "column": 1,
+          "scope": "consolidated",
+          "currency": "USD",
+          "original_units": "USD millions",
+          "unit_multiplier": 1000000
+        }
+      ]
+    },
+    {
+      "metric": "ebitda",
+      "reporting_year": 2025,
+      "status": "MISSING",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": null,
+      "currency": null,
+      "original_amount": null,
+      "unit_multiplier": null,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "EBITDA",
+            "–",
+            ""
+          ],
+          "header": [
+            "USD millions",
+            "2024",
+            "2025"
+          ],
+          "source_excerpt": "EBITDA | – | ",
+          "source_context": "USD millions | 2024 | 2025",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.\nComparative figures precede the current year. EBITDA is undisclosed.",
+          "period": "calendar_year",
+          "column": 2,
+          "scope": "consolidated",
+          "currency": "USD",
+          "original_units": "USD millions",
+          "unit_multiplier": 1000000
+        }
+      ]
+    },
+    {
+      "metric": "ebitda",
+      "reporting_year": 2024,
+      "status": "MISSING",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": null,
+      "currency": null,
+      "original_amount": null,
+      "unit_multiplier": null,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "EBITDA",
+            "–",
+            ""
+          ],
+          "header": [
+            "USD millions",
+            "2024",
+            "2025"
+          ],
+          "source_excerpt": "EBITDA | – | ",
+          "source_context": "USD millions | 2024 | 2025",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.\nComparative figures precede the current year. EBITDA is undisclosed.",
+          "period": "calendar_year",
+          "column": 1,
+          "scope": "consolidated",
+          "currency": "USD",
+          "original_units": "USD millions",
+          "unit_multiplier": 1000000
+        }
+      ]
+    },
+    {
+      "metric": "ebit",
+      "reporting_year": 2025,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "2100000.0",
+      "currency": "USD",
+      "original_amount": "2.1",
+      "unit_multiplier": 1000000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "Operating income",
+            "4.6",
+            "2.1"
+          ],
+          "header": [
+            "USD millions",
+            "2024",
+            "2025"
+          ],
+          "source_excerpt": "Operating income | 4.6 | 2.1",
+          "source_context": "USD millions | 2024 | 2025",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.\nComparative figures precede the current year. EBITDA is undisclosed.",
+          "period": "calendar_year",
+          "column": 2,
+          "scope": "consolidated",
+          "currency": "USD",
+          "original_units": "USD millions",
+          "unit_multiplier": 1000000
+        }
+      ]
+    },
+    {
+      "metric": "ebit",
+      "reporting_year": 2024,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "4600000.0",
+      "currency": "USD",
+      "original_amount": "4.6",
+      "unit_multiplier": 1000000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "Operating income",
+            "4.6",
+            "2.1"
+          ],
+          "header": [
+            "USD millions",
+            "2024",
+            "2025"
+          ],
+          "source_excerpt": "Operating income | 4.6 | 2.1",
+          "source_context": "USD millions | 2024 | 2025",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.\nComparative figures precede the current year. EBITDA is undisclosed.",
+          "period": "calendar_year",
+          "column": 1,
+          "scope": "consolidated",
+          "currency": "USD",
+          "original_units": "USD millions",
+          "unit_multiplier": 1000000
+        }
+      ]
+    },
+    {
+      "metric": "net_income",
+      "reporting_year": 2025,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "-1500000.0",
+      "currency": "USD",
+      "original_amount": "-1.5",
+      "unit_multiplier": 1000000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "Profit for the year",
+            "2.5",
+            "(1.5)"
+          ],
+          "header": [
+            "USD millions",
+            "2024",
+            "2025"
+          ],
+          "source_excerpt": "Profit for the year | 2.5 | (1.5)",
+          "source_context": "USD millions | 2024 | 2025",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.\nComparative figures precede the current year. EBITDA is undisclosed.",
+          "period": "calendar_year",
+          "column": 2,
+          "scope": "consolidated",
+          "currency": "USD",
+          "original_units": "USD millions",
+          "unit_multiplier": 1000000
+        }
+      ]
+    },
+    {
+      "metric": "net_income",
+      "reporting_year": 2024,
+      "status": "EXTRACTED",
+      "scope": "consolidated",
+      "period": "calendar_year",
+      "amount": "2500000.0",
+      "currency": "USD",
+      "original_amount": "2.5",
+      "unit_multiplier": 1000000,
+      "evidence": [
+        {
+          "source_page": 2,
+          "row": [
+            "Profit for the year",
+            "2.5",
+            "(1.5)"
+          ],
+          "header": [
+            "USD millions",
+            "2024",
+            "2025"
+          ],
+          "source_excerpt": "Profit for the year | 2.5 | (1.5)",
+          "source_context": "USD millions | 2024 | 2025",
+          "statement_heading": "Consolidated income statement",
+          "table_context": "Consolidated income statement\nYears ended 31 December.\nComparative figures precede the current year. EBITDA is undisclosed.",
+          "period": "calendar_year",
+          "column": 1,
+          "scope": "consolidated",
+          "currency": "USD",
+          "original_units": "USD millions",
+          "unit_multiplier": 1000000
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "code": "MISSING",
+      "message": "No numeric value was reported in the selected statement scope.",
+      "metric": "ebitda",
+      "reporting_year": 2025,
+      "source_pages": [
+        2
+      ]
+    },
+    {
+      "code": "MISSING",
+      "message": "No numeric value was reported in the selected statement scope.",
+      "metric": "ebitda",
+      "reporting_year": 2024,
+      "source_pages": [
+        2
+      ]
+    }
+  ],
+  "calculations": [
+    {
+      "metric": "ebitda_margin",
+      "reporting_year": 2025,
+      "percentage": null,
+      "explanation": "ebitda for 2025 is missing."
+    },
+    {
+      "metric": "ebit_margin",
+      "reporting_year": 2025,
+      "percentage": "4.08560311284046692607003891050583657587548638132295719844358",
+      "explanation": null
+    },
+    {
+      "metric": "net_profit_margin",
+      "reporting_year": 2025,
+      "percentage": "-2.91828793774319066147859922178988326848249027237354085603113",
+      "explanation": null
+    },
+    {
+      "metric": "ebitda_margin",
+      "reporting_year": 2024,
+      "percentage": null,
+      "explanation": "ebitda for 2024 is missing."
+    },
+    {
+      "metric": "ebit_margin",
+      "reporting_year": 2024,
+      "percentage": "9.54356846473029045643153526970954356846473029045643153526971",
+      "explanation": null
+    },
+    {
+      "metric": "net_profit_margin",
+      "reporting_year": 2024,
+      "percentage": "5.18672199170124481327800829875518672199170124481327800829876",
+      "explanation": null
+    },
+    {
+      "metric": "revenue_growth",
+      "reporting_year": 2025,
+      "percentage": "6.63900414937759336099585062240663900414937759336099585062241",
+      "explanation": null
+    }
+  ],
+  "demonstration": true
+}
