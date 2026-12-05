@@ -34,7 +34,11 @@ python -m deal_reporting --input examples/ambiguous-report.json --output-dir out
 
 ## Input contract
 
-The bundled JSON files come from fictional PDFs processed by Financial Report Extractor. The optional `demonstration: true` field labels both outputs as fictional. This CLI accepts the extractor’s JSON and installs independently. Its input is JSON, and PDF interpretation happens upstream.
+Automated Deal Reporting accepts validated JSON reports from [Financial Report Extractor](https://github.com/pali192/financial-report-extractor), an independent Python CLI that extracts, normalizes, and validates income statement data from supported PDFs. Both CLIs can be installed and run independently. The structured JSON data contract is the only link between them.
+
+Annual Report PDF → Financial Report Extractor → Validated JSON → Automated Deal Reporting → PowerPoint & Excel
+
+The bundled JSON files come from fictional PDFs processed by Financial Report Extractor. The optional `demonstration: true` field labels both outputs as fictional.
 
 | Field | Supported data |
 | --- | --- |
